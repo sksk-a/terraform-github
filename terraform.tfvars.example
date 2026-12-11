@@ -1,0 +1,5 @@
+github_owner       = "your-github-login"
+collaborator_login = ""
+webhook_url        = "https://example.com/webhook"
+webhook_active     = false
+webhook_events     = ["issues", "pull_request"]
